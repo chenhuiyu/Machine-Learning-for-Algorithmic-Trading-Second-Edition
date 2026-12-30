@@ -1,3 +1,8 @@
+> **Machine Learning for Trading · A short route through the book**
+> [Data sources](#02-market--fundamental-data-sources-and-techniques) → [Feature engineering](#04-financial-feature-engineering-how-to-research-alpha-factors) → [Model evaluation](#06-the-machine-learning-process) → [Backtesting](#08-the-ml4t-workflow-from-model-to-strategy-backtesting)
+> For a reproducible exercise, write down when each input first becomes observable and keep a chronological holdout. Compare predictions with and without transaction costs in the simulation.
+> [Environment and datasets](#installation-data-sources-and-bug-reports) · [Author’s repository](https://github.com/stefan-jansen/machine-learning-for-trading)
+
 # ML for Trading - 2<sup>nd</sup> Edition
 
 This [book](https://www.amazon.com/Machine-Learning-Algorithmic-Trading-alternative/dp/1839217715?pf_rd_r=GZH2XZ35GB3BET09PCCA&pf_rd_p=c5b6893a-24f2-4a59-9d4b-aff5065c90ec&pd_rd_r=91a679c7-f069-4a6e-bdbb-a2b3f548f0c8&pd_rd_w=2B0Q0&pd_rd_wg=GMY5S&ref_=pd_gw_ci_mcx_mr_hp_d) aims to show how ML can add value to algorithmic trading strategies in a practical yet comprehensive way. It covers a broad range of ML techniques from linear regression to deep reinforcement learning and demonstrates how to build, backtest, and evaluate a trading strategy driven by model predictions.  
@@ -515,4 +520,4 @@ To this end, we focus on the broad range of indicators implemented by TA-Lib (se
 This chapter covers: 
 - How to compute several dozen technical indicators using TA-Lib and NumPy/pandas,
 - Creating the formulaic alphas describe in the above paper, and
-- Evaluating the predictive quality of the results using various metrics from rank correlation and mutual information to feature importance, SHAP values and Alphalens. 
+- Evaluating the predictive quality of the results using various metrics from rank correlation and mutual information to feature importance, SHAP values and Alphalens.
