@@ -1,4 +1,7 @@
-> **Machine Learning for Trading · A short route through the book**
+> **Machine Learning for Trading · Audit the timeline of one prediction**
+>
+> For a feature derived from a closing price, mark three times on paper. When was the close available? When did the model produce a prediction? When could the simulated order execute? If the simulated fill precedes the input, fix the alignment before comparing model scores.
+>
 > [Data sources](#02-market--fundamental-data-sources-and-techniques) → [Feature engineering](#04-financial-feature-engineering-how-to-research-alpha-factors) → [Model evaluation](#06-the-machine-learning-process) → [Backtesting](#08-the-ml4t-workflow-from-model-to-strategy-backtesting)
 > For a reproducible exercise, write down when each input first becomes observable and keep a chronological holdout. Compare predictions with and without transaction costs in the simulation.
 > [Environment and datasets](#installation-data-sources-and-bug-reports) · [Author’s repository](https://github.com/stefan-jansen/machine-learning-for-trading)
